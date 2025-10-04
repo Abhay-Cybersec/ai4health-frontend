@@ -1,0 +1,134 @@
+.home {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(135deg, rgba(139, 0, 0, 0.1), rgba(220, 20, 60, 0.05));
+  border-radius: 16px;
+  margin-bottom: 60px;
+}
+
+.hero-title {
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  background: linear-gradient(135deg, #DC143C, #8B0000);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.hero-subtitle {
+  font-size: 20px;
+  color: #cccccc;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+.about {
+  margin-bottom: 60px;
+}
+
+.about h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+  color: #DC143C;
+}
+
+.about-text {
+  font-size: 18px;
+  line-height: 1.8;
+  color: #cccccc;
+  margin-bottom: 30px;
+}
+
+.disclaimer {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 20px;
+  background: rgba(139, 0, 0, 0.2);
+  border-left: 4px solid #DC143C;
+  border-radius: 8px;
+  color: #ffcccc;
+}
+
+.conditions h2 {
+  font-size: 32px;
+  margin-bottom: 30px;
+  color: #DC143C;
+}
+
+.conditions-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.condition-card {
+  padding: 30px;
+  background: rgba(26, 26, 26, 0.8);
+  border: 1px solid rgba(139, 0, 0, 0.3);
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.condition-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(139, 0, 0, 0.3);
+  border-color: #8B0000;
+}
+
+.condition-card.high {
+  border-left: 4px solid #DC143C;
+}
+
+.condition-card.moderate {
+  border-left: 4px solid #FFA500;
+}
+
+.condition-card.low {
+  border-left: 4px solid #32CD32;
+}
+
+.condition-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, #8B0000, #A52A2A);
+  border-radius: 12px;
+  margin-bottom: 20px;
+  color: #ffffff;
+}
+
+.condition-card h3 {
+  font-size: 20px;
+  margin-bottom: 12px;
+  color: #ffffff;
+}
+
+.condition-card p {
+  color: #cccccc;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 32px;
+  }
+
+  .hero-subtitle {
+    font-size: 16px;
+  }
+
+  .conditions-grid {
+    grid-template-columns: 1fr;
+  }
+}
